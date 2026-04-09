@@ -1,0 +1,5 @@
+path: ..
+train: train_yolo/images
+val: val_yolo/images/no_mask_no_glasses
+nc: 2
+names: [closed_eye, open_eye]
